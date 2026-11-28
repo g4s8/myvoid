@@ -1,6 +1,6 @@
 # Template file for 'secctl'
 pkgname=secctl
-version=0.0.10
+version=0.1.0
 revision=1
 build_style=go
 go_import_path="github.com/g4s8/secctl"
@@ -10,7 +10,7 @@ maintainer="Kirill Che. <g4s8.public@gmail.com>"
 license="MIT"
 homepage="https://github.com/g4s8/secctl"
 distfiles="${homepage}/archive/refs/tags/v${version}.tar.gz"
-checksum=6f5b6eeab6624cc996882e56c890e36f9957630196440d4f2e1ea336f4066e0e
+checksum=438d3d22de3f9b68c338063bd3da1130776b66e26dc01918c7fa6422a2accdb1
 
 post_install() {
 	vlicense LICENSE
