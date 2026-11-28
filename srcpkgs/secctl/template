@@ -1,0 +1,17 @@
+# Template file for 'secctl'
+pkgname=secctl
+version=0.0.10
+revision=1
+build_style=go
+go_import_path="github.com/g4s8/secctl"
+go_ldflags="-X main.version=${version} -X main.builtBy=xbps-src"
+short_desc="Interactive terminal tool for editing Kubernetes secrets"
+maintainer="Kirill Che. <g4s8.public@gmail.com>"
+license="MIT"
+homepage="https://github.com/g4s8/secctl"
+distfiles="${homepage}/archive/refs/tags/v${version}.tar.gz"
+checksum=6f5b6eeab6624cc996882e56c890e36f9957630196440d4f2e1ea336f4066e0e
+
+post_install() {
+	vlicense LICENSE
+}
