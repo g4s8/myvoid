@@ -1,0 +1,15 @@
+# Template file for 'bulkcat'
+pkgname=bulkcat
+version=0.1.0
+revision=1
+build_style=cargo
+short_desc="Print matching text files with filename headers"
+maintainer="Kirill Che. <g4s8.public@gmail.com>"
+license="MIT"
+homepage="https://github.com/g4s8/bulkcat"
+distfiles="${homepage}/archive/refs/tags/v${version}.tar.gz"
+checksum=f307172799f0779a1818fe67ae46825f15ec0813a525741e2cab2827e590afc8
+
+post_install() {
+	vlicense LICENSE
+}
